@@ -1,0 +1,26 @@
+# .gitignore équilibré
+# Environnements
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers sensibles
+.env
+.env.local
+*.key
+*.pem
+
+# Fichiers générés
+reports/
+output/
+*.log
+
+# Système
+.DS_Store
+Thumbs.db

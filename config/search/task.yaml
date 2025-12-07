@@ -1,0 +1,27 @@
+site_web_taks:
+  description: >
+    Effectuer une recherche d'informations sur un site web  specifique.
+    Qui peut etre un site web universitaire ou e-learning.
+    Regarder les informations pertinentes sur le site web.
+    L'etats des lieux des informations trouvees.
+    L'objectifs de la creation de se site web.
+  expected_output: >
+    Donne une description detailler de la recherche.
+
+internet_taks:
+  description: >
+    Effectuer une recherche d'informations sur internet.
+    Sur l'education universitaire, les plateformes e-learning, les tendances edtech.
+    Analyser les resultats de recherche.
+    Fournir un resume des informations trouvees.
+  expected_output: >
+    Donne une description detailler de la recherche.
+  
+rapport_taks:
+  description: >
+    Creer un rapport detailler sur le contexte de la recherche effectuee.
+    Inclure les resultats de la recherche sur le site web specifique et sur internet.
+    Analyser les donnees et fournir des recommandations.
+    Et ce que le site repond aux besoins des gens actuellement.
+  expected_output: >
+    Un rapport detailler avec des recommandations.
