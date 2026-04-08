@@ -8,10 +8,12 @@ load_dotenv()
 os.environ["GROQ_API_KEY"]
 os.environ["SERPER_API_KEY"]
 os.environ["COHERE_API_KEY"]
-llm1 = LLM(model="groq/groq/compound")
-llm2= LLM(model="groq/groq/compound-mini")
-llm3= LLM(model="groq/qwen/qwen3-32b")
-
+# llm1 = LLM(model="groq/meta-llama/llama-4-maverick-17b-128e-instruct")
+# llm2= LLM(model="groq/meta-llama/llama-guard-4-12b")
+# llm3= LLM(model="groq/openai/gpt-oss-120b")
+llm1= LLM(model="ollama/gemma3:1b", base_url="http://localhost:11434")
+llm2= LLM(model="ollama/gemma3:1b", base_url="http://localhost:11434")
+llm3= LLM(model="ollama/gemma3:1b", base_url="http://localhost:11434")
 def search_website(url:str):
     site_web_tool= ScrapeWebsiteTool(website_url=url)
     internet_tool= SerperDevTool()
